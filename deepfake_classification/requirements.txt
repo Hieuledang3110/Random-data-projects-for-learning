@@ -1,0 +1,12 @@
+kagglehub
+numpy
+pandas
+torch
+torchvision
+scikit-learn
+pillow
+tqdm
+matplotlib
+ipykernel
+ipywidgets
+notebook
