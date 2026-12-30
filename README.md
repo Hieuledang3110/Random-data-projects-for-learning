@@ -10,6 +10,8 @@ Small projects I use to learn machine learning and data analysis. Each one has a
 
 ## Deepfake detector
 
+**In short:** I fine-tuned a ResNet50 to tell deepfakes from real photos, and it scored 99.87%. That looked too good, so I checked the files. Every fake was a JPEG and every real photo was a PNG, so file type alone gave the answer away. I saved all the images in one format and trained again, and it still scored 99.92%. File type may not be the whole explanation, but I can't rule it out, because the fakes had already been compressed once. I would not trust the model on new images until it is tested on a different dataset.
+
 **Notebooks:** [original images](deepfake_classification/different_format.ipynb) and [same format for every image](deepfake_classification/same_format.ipynb)
 
 **Data:** 57,071 images from [deepfake-vs-real-60k](https://www.kaggle.com/datasets/prithivsakthiur/deepfake-vs-real-60k) on Kaggle, split 70% training, 15% validation and 15% test.
